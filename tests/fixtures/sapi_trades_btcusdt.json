@@ -1,0 +1,162 @@
+[
+ {
+  "id": 4462098,
+  "price": "79665.92",
+  "qty": "0.00571",
+  "baseQty": "0.00000007",
+  "time": 1788756261966,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462099,
+  "price": "79704.00",
+  "qty": "0.01251",
+  "baseQty": "0.00000016",
+  "time": 1788756375508,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462100,
+  "price": "79704.79",
+  "qty": "0.00125",
+  "baseQty": "0.00000002",
+  "time": 1788756630185,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462101,
+  "price": "79704.00",
+  "qty": "0.00416",
+  "baseQty": "0.00000005",
+  "time": 1788756723748,
+  "isBuyerMaker": true
+ },
+ {
+  "id": 4462102,
+  "price": "79704.00",
+  "qty": "0.00492",
+  "baseQty": "0.00000006",
+  "time": 1788756723755,
+  "isBuyerMaker": true
+ },
+ {
+  "id": 4462103,
+  "price": "79704.00",
+  "qty": "0.00939",
+  "baseQty": "0.00000012",
+  "time": 1788756723755,
+  "isBuyerMaker": true
+ },
+ {
+  "id": 4462113,
+  "price": "79652.72",
+  "qty": "0.00672",
+  "baseQty": "0.00000008",
+  "time": 1788756902313,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462114,
+  "price": "79727.57",
+  "qty": "0.00073",
+  "baseQty": "0.00000001",
+  "time": 1788757480458,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462115,
+  "price": "79727.57",
+  "qty": "0.00352",
+  "baseQty": "0.00000004",
+  "time": 1788757480458,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462116,
+  "price": "79727.57",
+  "qty": "0.00236",
+  "baseQty": "0.00000003",
+  "time": 1788757480458,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462118,
+  "price": "79768.48",
+  "qty": "0.00662",
+  "baseQty": "0.00000008",
+  "time": 1788757582462,
+  "isBuyerMaker": true
+ },
+ {
+  "id": 4462119,
+  "price": "79723.00",
+  "qty": "0.01000",
+  "baseQty": "0.00000013",
+  "time": 1788757882236,
+  "isBuyerMaker": true
+ },
+ {
+  "id": 4462120,
+  "price": "79711.00",
+  "qty": "0.01000",
+  "baseQty": "0.00000013",
+  "time": 1788757941060,
+  "isBuyerMaker": true
+ },
+ {
+  "id": 4462121,
+  "price": "79688.00",
+  "qty": "0.01000",
+  "baseQty": "0.00000013",
+  "time": 1788757942077,
+  "isBuyerMaker": true
+ },
+ {
+  "id": 4462122,
+  "price": "79780.24",
+  "qty": "0.00571",
+  "baseQty": "0.00000007",
+  "time": 1788758105144,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462123,
+  "price": "79812.00",
+  "qty": "0.01251",
+  "baseQty": "0.00000016",
+  "time": 1788758105205,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462124,
+  "price": "79816.32",
+  "qty": "0.00014",
+  "baseQty": "0.00000000",
+  "time": 1788758282480,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462125,
+  "price": "79832.00",
+  "qty": "0.00775",
+  "baseQty": "0.00000010",
+  "time": 1788758480372,
+  "isBuyerMaker": true
+ },
+ {
+  "id": 4462126,
+  "price": "79857.09",
+  "qty": "0.00061",
+  "baseQty": "0.00000001",
+  "time": 1788758715573,
+  "isBuyerMaker": false
+ },
+ {
+  "id": 4462127,
+  "price": "79849.16",
+  "qty": "0.00577",
+  "baseQty": "0.00000007",
+  "time": 1788758890777,
+  "isBuyerMaker": true
+ }
+]
